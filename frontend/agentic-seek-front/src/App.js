@@ -224,7 +224,7 @@ function App() {
         </div>
         <div className="header-actions">
           <a
-            href="https://github.com/Fosowl/agenticSeek"
+            href="https://github.com/z3roai/agenticSeek"
             target="_blank"
             rel="noopener noreferrer"
             className="action-button github-link"
